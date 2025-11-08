@@ -1,0 +1,6 @@
+openai-whisper
+torch
+srt
+colorama
+pyfiglet
+yt-dlp
